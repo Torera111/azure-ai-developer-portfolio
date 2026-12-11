@@ -1,0 +1,12 @@
+@"
+#Enivironment & Secrets
+.env
+.env.*
+*.ps1
+
+#Python caches & virtual environments
+__pycache__/
+.py[cod]
+venv/
+.venv/
+"@ | Out-File -FilePath .gitignore -Encoding utf8 -Force
